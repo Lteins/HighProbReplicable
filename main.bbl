@@ -1,0 +1,14 @@
+\newcommand{\etalchar}[1]{$^{#1}$}
+\begin{thebibliography}{DGK{\etalchar{+}}21}
+
+\bibitem[DGK{\etalchar{+}}21]{diakonikolas2021optimal}
+I.~Diakonikolas, T.~Gouleakis, D.~M. Kane, J.~Peebles, and E.~Price.
+\newblock Optimal testing of discrete distributions with high probability.
+\newblock In {\em Proceedings of the 53rd Annual ACM SIGACT Symposium on Theory of Computing}, pages 542--555, 2021.
+
+\bibitem[ILPS22]{impagliazzo2022reproducibility}
+R.~Impagliazzo, R.~Lei, T.~Pitassi, and J.~Sorrell.
+\newblock Reproducibility in learning.
+\newblock In {\em Proceedings of the 54th annual ACM SIGACT symposium on theory of computing}, pages 818--831, 2022.
+
+\end{thebibliography}

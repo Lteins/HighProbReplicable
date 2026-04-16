@@ -1,0 +1,16 @@
+{
+  "name": "LaTeX Codespace",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "postCreateCommand": "sudo rm -f /etc/apt/sources.list.d/yarn.list && sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-fonts-recommended texlive-fonts-extra texlive-science texlive-bibtex-extra latexmk",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "james-yu.latex-workshop"
+      ],
+      "settings": {
+        "files.autoSave": "afterDelay",
+        "latex-workshop.view.pdf.viewer": "tab"
+      }
+    }
+  }
+}

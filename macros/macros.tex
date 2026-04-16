@@ -1,0 +1,192 @@
+\usepackage{dsfont}
+% \usepackage{algpseudocode}
+\usepackage{xcolor}
+\usepackage{comment}
+
+
+
+\ifnum\colorful=1
+% comments
+\newcommand{\todo}[1]{\textcolor{red}{TODO: #1}}
+\newcommand{\chris}[1]{\footnote{\textcolor{blue}{[CY: #1]}}}
+\newcommand{\edit}[1]{\textcolor{violet}{#1}}
+\newcommand{\snew}[1]{\textcolor{orange}{#1}}
+\newcommand{\snote}[1]{\footnote{\textcolor{orange}{\bf [[Sihan: {#1}\bf ]] }}}
+\newcommand{\jnote}[1]{\footnote{\textcolor{olive}{\bf [[Jingyi: {#1}\bf ]] }}}
+\newcommand{\inote}[1]{\footnote{{\bf [[Ilias: {#1}\bf ]] }}}
+\newcommand{\jnew}[1]{\textcolor{cyan}{#1}}
+\else
+\newcommand{\todo}[1]{}
+\newcommand{\chris}[1]{}
+\newcommand{\sihan}[1]{}
+
+
+
+\newcommand{\edit}[1]{#1}
+\newcommand{\snew}[1]{#1}
+\newcommand{\jnew}[1]{#1}
+
+\newcommand{\jnote}[1]{}
+\newcommand{\inote}[1]{}
+\newcommand{\snote}[1]{}
+\fi
+
+
+% Formatting
+\newcommand{\proofparagraph}[1]{\item \paragraph{#1}\mbox{}\\}
+\newlist{encase}{enumerate}{1}
+\setlist[encase]{label=Case \arabic*:, leftmargin=0.1cm,align=left}
+\newenvironment{myitemize}
+{\begin{itemize}[leftmargin=0.4cm,align=left]}
+{\end{itemize}}
+
+% Algorithms
+\newcommand{\alg}[1]{\textsc{\bfseries \footnotesize #1}}
+\newcommand{\innerAlg}{\mathcal{A}}
+\newcommand{\outerAlg}{\mathcal{A}'}
+\newcommand{\p}{\mathbf p}
+\newcommand{\q}{\mathbf q}
+\algrenewcommand\algorithmicrequire{\textbf{Input:}}
+\algrenewcommand\algorithmicensure{\textbf{Output:}}
+
+% Complexity
+\newcommand{\bigO}[1]{O \left( #1 \right)}
+\newcommand{\litO}[1]{o \left( #1 \right)}
+\newcommand{\bigTh}[1]{\Theta \left( #1 \right)}
+\newcommand{\bigOm}[1]{\Omega \left( #1 \right)}
+
+\newcommand{\tTh}[1]{\tilde{\Theta}(#1)}
+\newcommand{\tO}[1]{\tilde{O} (#1)}
+\newcommand{\tOm}[1]{\tilde{\Omega} ( #1 )}
+
+\newcommand{\bigtO}[1]{\tilde{O} \left( #1 \right)}
+\newcommand{\bigtOm}[1]{\tilde{\Omega} \left( #1 \right)}
+
+\newcommand{\poly}[1]{{\rm poly} \left( #1 \right)}
+
+% Calculus
+\newcommand{\pderiv}[1]{\frac{\partial}{\partial #1}}
+\newcommand{\pderivk}[2]{\frac{\partial^{#2}}{\partial {#1}^{#2}}}
+
+% Probability
+\newcommand{\E}[1]{\mathds{E}\left[#1\right]}
+\newcommand{\Ep}{\mathds{E}}
+\newcommand{\Var}{\mathrm{Var}}
+\newcommand{\Cov}{\mathrm{Cov}}
+\newcommand{\Bias}{\mathrm{Bias}}
+\newcommand{\dtv}{d_{\text{TV}}}
+\newcommand{\BinomD}[2]{\mathrm{Binom}\left(#1, #2\right)}
+\newcommand{\UnifD}[1]{\mathrm{Unif} \left(#1\right)}
+\newcommand{\PoiD}[1]{\mathrm{Poi} \left(#1\right)}
+\newcommand{\BernD}[1]{\mathrm{Bern} \left(#1\right)}
+\newcommand{\iid}{{i.i.d.}\ }
+\newcommand{\ind}[1]{\mathbf{1}[#1]}
+\newcommand{\tvd}[1]{\dtv \left(#1\right)}
+\newcommand{\supp}{\mathrm{supp}}
+
+% Theorems
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{observation}[theorem]{Observation}
+\newtheorem{assumption}[theorem]{Assumption}
+\newtheorem{property}[theorem]{Property}
+\newtheorem{question}{Open Question}
+
+% Standard Mathematical Symbols
+
+\newcommand{\C}{\mathds{C}}
+\newcommand{\N}{\mathds{N}}
+\newcommand{\Z}{\mathds{Z}}
+\newcommand{\R}{\mathds{R}}
+\newcommand{\Q}{\mathds{Q}}
+\newcommand{\family}{\mathcal{F}}
+\newcommand{\distribution}{\mathbf p}
+\newcommand{\distrq}{\mathbf q}
+\newcommand{\domain}{\mathcal{X}}
+\newcommand{\range}{\mathcal{Y}}
+\newcommand{\hypotheses}{\mathcal{H}}
+\newcommand{\calO}{\mathcal{O}}
+\newcommand{\partition}{\mathcal{P}}
+\newcommand{\gaussian}{\mathcal{N}}
+
+\newcommand{\sign}{\text{sgn}}
+% \newcommand{\abs}{\mathrm{abs}}
+\newcommand{\snorm}[2]{||#2||_{#1}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\polylog}{\mathrm{polylog}}
+
+% Geometry
+\newcommand{\vol}{\mathrm{vol}_{N}}
+\newcommand{\area}{\mathrm{vol}_{N - 1}}
+\newcommand{\volF}[1]{\mathrm{vol}_{#1}}
+\newcommand{\closure}{\mathrm{cl}}
+\newcommand{\interior}{\mathrm{int}}
+\newcommand{\exterior}{\mathrm{ext}}
+\newcommand{\conv}{\mathrm{Conv}}
+
+% Sets
+\newcommand{\given}{\textrm{\xspace s.t.\ \xspace}}
+\newcommand{\forallT}{\textrm{\xspace for all \xspace}}
+\newcommand{\andT}{\textrm{\xspace and \xspace}}
+\newcommand{\orT}{\textrm{\xspace or \xspace}}
+\newcommand{\otherwise}{\textrm{\xspace o/w \xspace}}
+\newcommand{\ceil}[1]{\left\lceil #1 \right\rceil}
+\newcommand{\floor}[1]{\left\lfloor #1 \right\rfloor}
+\newcommand{\set}[1]{\{#1\}}
+\newcommand{\bigset}[1]{\left\{#1\right\}}
+
+% Graph Theory
+\newcommand{\wt}{\mathsf{wt}}
+\newcommand{\distT}{d}
+\newcommand{\distF}[2]{\distT_{#1} \left(#2\right)}
+\newcommand{\diamT}{\mathsf{diam}}
+\newcommand{\diamF}[1]{\diamT \left(#1\right)}
+\newcommand{\eccT}{\mathsf{ecc}}
+\newcommand{\eccF}[2]{\eccT_{#1} \left(#2\right)}
+\newcommand{\radT}{\mathsf{rad}}
+\newcommand{\radF}[1]{\radT \left(#1\right)}
+\newcommand{\girthT}{\mathsf{g}}
+\newcommand{\girthF}[1]{\girthT \left(#1\right)}
+
+% Linear Algebra
+\newcommand{\rank}{\mathrm{rank}}
+\newcommand{\tr}{\mathrm{tr}}
+\newcommand{\norm}[2]{\left|\left|#1\right|\right|_{#2}}
+
+% Complex Numbers
+\renewcommand{\Re}{\operatorname{Re}}
+\renewcommand{\Im}{\operatorname{Im}}
+
+% Code
+\newcommand{\code}[1]{\text{{\fontfamily{lmtt}\selectfont #1}}}
+
+% Lazy Shortcut
+\newcommand{\lp}{\left}
+\newcommand{\rp}{\right}
+\newcommand{\abs}[1]{\lp| #1 \rp|}
+
+
+
+\newcommand{\KL}{\text{KL}}
+\newcommand{\JS}{\text{JS}}
+\newcommand{\slearnbound}{ \frac{\eps^2\delta^2 m ^2 \log^2 n}{ n^2} }
+\newcommand{\SO}{\mathbf{SO}}
+\newcommand{\Uni}{\text{Uniform}}
+\newcommand{\seg}{\text{seg}}
+\newcommand{\algname}[1]{\textit{#1}}
+
+\newcommand{\BD}{ K }
+\newcommand{\BX}{ Q }
+\newcommand{\iat}{isoperimetric approximate tiling}
+\newcommand{\iats}{isoperimetric approximate tilings}
+\newcommand{\1}{\mathbf{1}}
+\newcommand{\0}{\mathbf{0}}
+\newcommand{\n}{\mathbf n}
+
+% \newcommand{\alg}{\mathcal A}
