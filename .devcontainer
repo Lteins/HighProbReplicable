@@ -5,7 +5,8 @@
   "customizations": {
     "vscode": {
       "extensions": [
-        "james-yu.latex-workshop"
+        "james-yu.latex-workshop",
+        "moshfeu.gitdoc"
       ],
       "settings": {
         "files.autoSave": "afterDelay",

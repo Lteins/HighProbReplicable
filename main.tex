@@ -69,7 +69,7 @@
 \input{macros/macros}
 \input{macros/specific_macros}
 
-\title{Replicability Implies High Probability}
+\title{Replicability Implies High Success Probability}
 \date{February 2026}
 
 \begin{document}
@@ -108,7 +108,7 @@ A $(\eps,\rho)$-replicable $\mathcal{P}$ tester is defined to be a $\rho$-replic
 
 Outside the context of distribution testing, a $\rho$-replicable tester with high constant success probability does not automatically success with arbitrary high probability. Concretely, a counterexample is as follows: consider the randomized tester that will always reject on $1/6$ fraction of the random strings, and for the remaining $5/6$ fraction of ``good'' random strings, the algorithm accepts $1-(6/5)\rho$ fraction of the fresh multisets from a yes-instance, then for this specific yes-instance, the algorithm is $\rho$-replicable but the success probability $\in (2/3,5/6)$ is not $\ge 1-\rho$.
 
-However, we will show that a slightly stronger notion of replicability does imply high success probability in the context of distribution testing. To motivate the exact definition of this stronger notion, we first introduce the notion of $l_1$-replicability. The are two main differences. First, an $l_1$-replicable tester produces continuous outputs in $[0,1]$ rather than discrete values of $0$ or $1$. Second, instead of bounding the probability of specific outcomes, $l_1$-replicability constrains the expected $l_1$-norm of the tester's outputs. Formally,
+However, we will show that a slightly stronger notion of replicability does imply high success probability in the context of distribution testing. To motivate the exact definition of this stronger notion, we first introduce the notion of $\ell_1$-replicability. The are two main differences. First, an $l_1$-replicable tester produces continuous outputs in $[0,1]$ rather than discrete values of $0$ or $1$. Second, instead of bounding the probability of specific outcomes, $l_1$-replicability constrains the expected $l_1$-norm of the tester's outputs. Formally,
 
 \begin{definition}[$(\eps,\rho)$-$l_1$-replicable $\mathcal{P}$ tester]
 \label{def:l1_rep_P_tester}
